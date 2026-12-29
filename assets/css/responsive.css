@@ -25,7 +25,7 @@
 }
 
 @media (max-width: 1024px) {
-  .header-leetcode { display: none; }
+  .header-github { display: none; }
 }
 
 /* Small tablet / large phone */
