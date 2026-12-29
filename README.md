@@ -58,31 +58,6 @@ Then open <http://localhost:4173>.
 
 ---
 
-## Publish with GitHub Pages
-
-1. Create a new repository on GitHub (for example `portfolio` or `<username>.github.io`).
-2. From this folder, initialise git and push the `main` branch:
-
-   ```bash
-   git init
-   git add .
-   git commit -m "Launch personal portfolio"
-   git branch -M main
-   git remote add origin https://github.com/Girrajjangid/<repo-name>.git
-   git push -u origin main
-   ```
-
-3. On GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
-4. The included workflow (`.github/workflows/deploy.yml`) runs on every push to `main` (or manually via **Actions → Deploy portfolio to GitHub Pages → Run workflow**), uploads the site, and publishes it.
-5. The site goes live at `https://<username>.github.io/<repo-name>/` (or `https://<username>.github.io/` for a `<username>.github.io` repo).
-
-### After the first deploy
-
-- Replace the **relative** `og:image` / `twitter:image` paths and add matching canonical / `og:url` tags in `index.html` using your final URL, e.g. `https://girrajjangid.github.io/portfolio/assets/img/og-image.png`. Social platforms expect absolute image URLs.
-- All asset paths are relative, so the site works from any sub-path without changes.
-
----
-
 ## Customising content
 
 | What | Where |
